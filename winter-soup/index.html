@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>天冷了，雞湯煮好了</title>
+<meta name="claude:search" content="姚家老火慢淬金華火腿老母雞湯的一頁式會員通知頁。會員看短片、按按鈕到 LINE 購物車訂購，或私訊喵老師。金黃湯色底、上方是火鍋淋湯影片，下方有三種組合、雪藏豬過年伴手禮、加購、新年優惠與港式蘿蔔糕預告。也可稱為活動頁、按鈕網站、landing page。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="姚家老火慢淬 金華火腿老母雞湯，煮好等你。看影片、選組合、線上訂購。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="天冷了，老母雞湯煮好等你">
+<meta property="og:description" content="姚家老火慢淬 金華火腿老母雞湯｜點開看影片、選組合">
+<!-- 換了網址，下一行的圖片網址要一起改，LINE 才會顯示預覽圖 -->
+<meta property="og:image" content="https://yaoliching.github.io/idream-info/winter-soup/share.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@900&display=swap">
+<style>
+/* 湯色為底，醬色為字，漆紅只給「訂購」 */
+:root{color-scheme:light;--broth:#efb44a;--pale:#fbe3ae;--ink:#2d120a;--red:#a81e14}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--broth);color:var(--ink);font:17px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:900;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,5vw,40px);line-height:1.25}
+p{margin:0}h2+p{margin-top:10px}
+.wrap{max-width:1080px;margin:auto;padding-inline:20px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 22px;border-radius:14px;font-weight:700;font-size:19px;text-decoration:none;color:var(--ink);border:2px solid var(--ink)}
+.btn.go{background:var(--red);border-color:var(--red);color:#fff}
+.btn:active{transform:translateY(2px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative}
+.film{position:relative;height:min(43svh,520px);overflow:hidden;background:#1c0d08}
+.film video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.film.open{height:auto;max-width:460px;margin:auto}
+.film.open video{aspect-ratio:9/16;height:auto;max-height:86svh;object-fit:contain}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:46px;fill:var(--broth);pointer-events:none}
+.film.open .wave{display:none}
+.play{position:absolute;right:16px;bottom:58px;min-height:44px;padding:6px 18px;border:0;border-radius:22px;background:var(--pale);color:var(--ink);font:700 16px/1.4 inherit;font-family:inherit;cursor:pointer}
+.film.open .play{display:none}
+.say{padding-block:10px 40px}
+.brand{font-weight:700;font-size:17px;margin-bottom:6px}
+h1{font-size:clamp(36px,10vw,60px);line-height:1.18}
+.say .lead{margin-top:12px;max-width:26em}
+.acts{display:grid;gap:12px;margin-top:22px;max-width:460px}
+@media(min-width:800px){
+ .hero{display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);min-height:min(100svh,860px)}
+ .film,.film.open{height:auto;max-width:none;margin:0}
+ .film video,.film.open video{position:absolute;inset:0;height:100%;max-height:none;aspect-ratio:auto}
+ .wave{display:none}.play{bottom:20px}
+ .say{align-self:center;padding:40px 6vw}
+}
+</style>
+<header class="hero">
+ <div class="film" id="film">
+  <video id="vid" src="soup.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="老母雞湯淋進火鍋，兩位長輩圍爐喝湯的短片"></video>
+  <svg class="wave" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20C70-4 130 6 200 24S340 44 400 12V46H0Z"/></svg>
+  <button class="play" id="play" type="button">開聲音看影片</button>
+ </div>
+ <div class="say wrap">
+  <p class="brand">姚家老火慢淬</p>
+  <h1>天冷了，<br>老母雞湯<br>煮好等你</h1>
+  <p class="lead">金華火腿老母雞湯，一鍋好湯，暖一份思念。冷凍包裝，送到你家附近的超商。</p>
+  <div class="acts" id="acts">
+   <a class="btn go" href="https://liff.line.me/2010286983-KluFiWkX">我要訂雞湯</a>
+   <a class="btn" href="#gift">看過年伴手禮</a>
+   <a class="btn" href="https://line.me/R/ti/p/@571tkwnh">有問題，問喵老師</a>
+  </div>
+ </div>
+</header>
+<main>
+
+<style>
+.sets{background:var(--pale);padding-block:48px 52px}
+.sets .top{display:grid;gap:14px;margin-bottom:26px}
+.price{font-weight:700;font-size:19px}
+.price b{font-family:"Noto Serif TC",serif;font-size:44px;line-height:1;margin-inline:4px}
+.grid{display:grid;gap:28px}
+.set{display:block;color:inherit;text-decoration:none}
+.set img{display:block;width:100%;aspect-ratio:1000/914;object-fit:cover;border-radius:14px}
+.set h3{font-size:24px;line-height:1.35;margin-top:12px}
+.set span{display:inline-block;margin-top:8px;font-weight:700;color:var(--red);text-decoration:underline;text-underline-offset:4px;min-height:32px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.sets .top{grid-template-columns:1fr auto;align-items:end}}
+</style>
+<section class="sets">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h2>一人五餐組，三種口味</h2>
+    <p>每組都有金華火腿老母雞湯 300cc 1 包、超濃厚雞白湯 300g 3 包，再選一樣搭配。</p>
+   </div>
+   <p class="price">每組 NT$<b>799</b></p>
+  </div>
+  <div class="grid">
+   <a class="set" href="https://liff.line.me/2010286983-KluFiWkX"><img src="set-fish.jpg" alt="老母雞湯、雞白湯與虱目魚思慕雞湯組合"><h3>配思慕雞湯</h3><p>虱目魚肉 110g＋雞白湯 170g，1 包。虱目魚以 60°C 舒肥，肉質軟嫩。</p><span>選 H-101-2</span></a>
+   <a class="set" href="https://liff.line.me/2010286983-KluFiWkX"><img src="set-sausage.jpg" alt="老母雞湯、雞白湯與雪藏豬香腸組合"><h3>配雪藏豬香腸</h3><p>芸彰牧場後腿肉香腸，1 包 6 支共 300g，原味或蒜味。</p><span>選 H-101-3</span></a>
+   <a class="set" href="https://liff.line.me/2010286983-KluFiWkX"><img src="set-pork.jpg" alt="老母雞湯、雞白湯與雪藏豬胛心肉片組合"><h3>配雪藏豬胛心</h3><p>芸彰牧場火鍋肉片，1 盒約 200g，下鍋涮一涮剛好。</p><span>選 H-101-4</span></a>
+  </div>
+ </div>
+</section>
+
+<style>
+.gift{background:var(--red);color:#fff;padding-block:48px 52px}
+.gift .lead{margin-top:10px;max-width:34em}
+.pork{display:grid;gap:26px;margin-top:26px}
+.pork a{color:inherit;text-decoration:none;display:block}
+.pork img{display:block;width:100%;border-radius:14px}
+.pork h3{font-size:24px;line-height:1.35}
+.pork .big h3{margin-top:14px}
+.pork .row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:center}
+.pork .side{display:grid;gap:22px;align-content:start}
+.pork b{color:var(--broth);font-size:21px}
+.pork u{text-underline-offset:4px;margin-left:10px}
+.deal{border-top:2px solid var(--broth);padding-top:18px}
+.deal p+p{margin-top:8px}
+@media(min-width:800px){.pork{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px}.pork .row{grid-template-columns:180px minmax(0,1fr)}}
+</style>
+<section class="gift" id="gift">
+ <div class="wrap">
+  <h2>過年伴手禮，還沒準備？</h2>
+  <p class="lead">芸彰牧場濕式熟成雪藏豬，瘦肉火鍋肉片與純後腿肉香腸，聖誕節新登場。孝親、送禮、自家圍爐都合適。</p>
+  <div class="pork">
+   <a class="big" href="https://liff.line.me/2010286983-KluFiWkX"><img src="sausage.jpg" alt="芸彰牧場雪藏豬香腸，原味與蒜味"><h3>純後腿肉香腸，任選 3 包</h3><p>原味、蒜味自由搭，每包 6 支共 300g。</p><b>$588</b><u>選 H-118</u></a>
+   <div class="side">
+    <a class="row" href="https://liff.line.me/2010286983-KluFiWkX"><img src="pork-loin.jpg" alt="雪藏豬里肌火鍋肉片"><div><h3>里肌火鍋肉片</h3><p>1 盒 200g</p><b>$205</b><u>選 H-107</u></div></a>
+    <a class="row" href="https://liff.line.me/2010286983-KluFiWkX"><img src="pork-shoulder.jpg" alt="雪藏豬胛心火鍋肉片"><div><h3>胛心火鍋肉片</h3><p>1 盒 200g</p><b>$180</b><u>選 H-106</u></div></a>
+    <div class="deal">
+     <p>香腸 3 包＋胛心 1 盒，共 $768，<b>小七免運</b></p>
+     <p>雞湯五餐組＋香腸 3 包，共 $1,387，免運再<b>送加碼禮</b></p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.more{padding-block:48px 56px}
+.more .wrap{display:grid;gap:40px}
+.add{display:grid;grid-template-columns:116px minmax(0,1fr);gap:18px;align-items:center}
+.add img{width:116px;border-radius:14px;display:block}
+.add h2{font-size:26px}
+.gifts{list-style:none;margin:16px 0 0;padding:0}
+.gifts li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:12px;padding-block:14px;border-top:2px solid var(--ink)}
+.gifts b{font-size:19px;line-height:1.45}
+.gifts small,.fee{font-size:15px;display:block}
+.fee{margin-top:14px;border-top:2px solid var(--ink);padding-top:14px}
+@media(min-width:800px){.more .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.add{align-self:start;grid-template-columns:minmax(0,1fr)}.add img{width:240px}}
+</style>
+<section class="more">
+ <div class="wrap">
+  <div class="add">
+   <img src="soup-pack.jpg" alt="金華火腿老母雞湯 300cc 包裝">
+   <div><h2>還想多喝幾包？</h2><p>訂任一組合，就能加購老母雞湯 300cc，每包 $199（原價 $239），最多 4 包。</p></div>
+  </div>
+  <div>
+   <h2>新年優惠，再度加碼</h2>
+   <ul class="gifts">
+    <li><b>滿 $720</b><span>7-ELEVEN 取貨免運<small>限量 25 單</small></span></li>
+    <li><b>滿 $1,200</b><span>送日式濃咖哩醬或法式吐司一份<small>隨機出貨，限量 50 份，到 1/15 為止</small></span></li>
+    <li><b>自取滿 $720</b><span>送保冷袋<small>永和區中山路一段 66 號，請先約時間</small></span></li>
+   </ul>
+   <p class="fee">冷凍運費：全家 $99、7-ELEVEN $129。滿額不含運費；剩餘名額以購物車顯示為準。</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.next{background:var(--pale);padding-block:44px 48px}
+.next .wrap{display:grid;gap:20px}
+.next .btn{max-width:460px}
+@media(min-width:800px){.next .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:40px}}
+</style>
+<section class="next">
+ <div class="wrap">
+  <div><h2>下週預告：港式蘿蔔糕</h2><p>港式蘿蔔糕下週開放預購，同時展開「送蘿蔔糕到偏鄉」活動，邀你一起把年味送給偏鄉。</p></div>
+  <a class="btn" href="https://line.me/R/ti/p/@571tkwnh">加 LINE，開賣通知你</a>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--ink);color:var(--pale);padding-block:44px 120px;text-align:center}
+footer .btn{max-width:420px;margin:20px auto 24px}
+footer p{font-size:15px}
+.bar{position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+.bar.on{transform:none;visibility:visible}
+.bar .btn{max-width:460px;margin:auto;min-height:52px}
+</style>
+<footer>
+ <div class="wrap">
+  <h2>今晚，喝碗熱湯吧</h2>
+  <a class="btn go" id="last" href="https://liff.line.me/2010286983-KluFiWkX">我要訂雞湯</a>
+  <p>姚家老火慢淬｜iDream 廚房　喵老師醜蔬果手作</p>
+  <p>LINE 官方帳號 @571tkwnh</p>
+ </div>
+</footer>
+<div class="bar" id="bar"><a class="btn go" href="https://liff.line.me/2010286983-KluFiWkX">我要訂雞湯</a></div>
+
+<script>
+{
+ const $=i=>document.getElementById(i), v=$('vid'), film=$('film');
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.autoplay=false;v.pause()}
+ $('play').addEventListener('click',()=>{
+  film.classList.add('open');v.controls=true;v.loop=false;v.muted=false;v.currentTime=0;
+  v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})});
+ });
+ // 畫面上看不到訂購按鈕時，才在底部出現
+ const seen={};
+ const io=new IntersectionObserver(es=>{
+  es.forEach(e=>seen[e.target.id]=e.isIntersecting);
+  $('bar').classList.toggle('on',!seen.acts&&!seen.last);
+ });
+ io.observe($('acts'));io.observe($('last'));
+}
+</script>
+</body>
+</html>
